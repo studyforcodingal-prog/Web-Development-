@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JAVASCRIPT FOR LOOP</title>
+    </head>
+    <body>
+        <h2>JAVASCRIPT FOR LOOP</h2>
+        <p id="demo"></p>
+        <script>
+
+            let fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes"];
+
+            let text = "";
+
+            for (let i=0; i< fruits.length; i++) {
+                text +=fruits[i] + "<br>";
+            }
+
+            document.getElementById("demo").innerHTML = text;
+        </script>
+    </body>
+</html>
